@@ -100,6 +100,7 @@
 - [Times Microwave LMR Cable](https://www.timesmicrowave.com/lmr) - Industry-standard flexible coaxial cable; manufacturer's loss tables and technical specifications for LMR-400, LMR-600, and LMR-900 series.
 - [The Cable Company Coax Loss Calculator](https://www.timesmicrowave.com/calculator) - Times Microwave online tool for calculating dB loss at frequency for all LMR cable types by run length.
 - [DX Engineering RG-6 and Hardline Resources](https://www.dxengineering.com/search/department/coaxial-cable) - Commercial-grade feedline options including CATV hardline adaptations popular for high-power installations.
+- [Fallback Atlas RF Calculator](https://fallbackatlas.com/rf-calculator/) - Browser calculator for radio horizon, coax feedline loss, power at the antenna, ERP and EIRP from 151 to 915 MHz.
 - [VK1OD Transmission Line Details](https://owenduffy.net/calc/tld.htm) - Owen Duffy's online transmission line calculator covering matched and mismatched loss, SWR, and impedance transformation.
 
 ### Antenna Modeling
